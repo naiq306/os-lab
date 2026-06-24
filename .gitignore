@@ -1,0 +1,11 @@
+build/
+.cache/
+
+# config files
+*.json
+
+# scripts
+*.sh
+
+.vscode
+*.txt
